@@ -1,0 +1,15 @@
+Data/1. bronze
+Data/2. silver
+scripts/*
+extra_data_format.json
+
+# data files: too large for GitHub (100 MB limit), share them separately
+*.csv
+*.npy
+*.backup
+*.gz
+*.zip
+
+# macOS / Jupyter
+.DS_Store
+.ipynb_checkpoints/
